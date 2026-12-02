@@ -946,7 +946,7 @@
       }, [brandProducts, products, searchQuery, sortConfig]);
 
       // 分頁計算（每頁預設 20 筆）
-      const PAGE_SIZE = 20;
+      const PAGE_SIZE = 50;
       const totalItems = filteredAndSortedProducts.length;
       const totalPages = Math.max(1, Math.ceil(totalItems / PAGE_SIZE));
       const safePage = Math.min(currentPage, totalPages);
