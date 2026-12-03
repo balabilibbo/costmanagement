@@ -933,7 +933,7 @@
                             {/* 7. 自動計算（活動成本） */}
                             <td className="py-1.5 px-2 text-right tabular-nums whitespace-nowrap">
                               {autoPromoCostPreview !== null ? (
-                                <span className="text-emerald-700 font-semibold">{formatCurrency(autoPromoCostPreview)}</span>
+                                <span className="text-[#e95412] font-semibold">{formatCurrency(autoPromoCostPreview)}</span>
                               ) : (
                                 <span className="text-zinc-400 text-[11px]">自動計算</span>
                               )}
@@ -2758,9 +2758,9 @@
                                 <span className="text-zinc-500 hidden sm:inline">原始售價 <strong className="text-zinc-800 font-medium">{formatCurrency(item.price)}</strong></span>
                               )}
                               <span className="text-zinc-500">成本 <strong className="text-zinc-800 font-medium">{formatCurrency(item.cost)}</strong></span>
-                              <span className="text-zinc-500">店內 <strong className="text-zinc-950 font-semibold">{formatCurrency(item.storeCost)}</strong></span>
+                              <span className="text-zinc-500">店內 <strong className="text-[#1e9b59] font-semibold">{formatCurrency(item.storeCost)}</strong></span>
                               {item.promoCost !== null && (
-                                <span className="text-emerald-700 hidden md:inline">活動 <strong className="font-semibold">{formatCurrency(item.promoCost)}</strong></span>
+                                <span className="text-[#e95412] hidden md:inline">活動 <strong className="font-semibold">{formatCurrency(item.promoCost)}</strong></span>
                               )}
                             </div>
                           </button>
@@ -3099,7 +3099,7 @@
                           {/* 活動成本自動預覽 */}
                           <td className="py-1.5 px-2 text-right tabular-nums whitespace-nowrap">
                             {inlineAutoPromoCostPreview !== null ? (
-                              <span className="text-emerald-700 font-semibold">{formatCurrency(inlineAutoPromoCostPreview)}</span>
+                              <span className="text-[#e95412] font-semibold">{formatCurrency(inlineAutoPromoCostPreview)}</span>
                             ) : (
                               <span className="text-zinc-400 text-[11px]">自動計算</span>
                             )}
@@ -3247,7 +3247,7 @@
                               {/* 店內成本 */}
                               <td
                                 onClick={() => startCellEdit(item, 'storeCost')}
-                                className="py-1.5 px-2.5 text-right tabular-nums font-semibold text-zinc-950 whitespace-nowrap cursor-pointer hover:bg-zinc-100"
+                                className="py-1.5 px-2.5 text-right tabular-nums font-semibold text-[#1e9b59] whitespace-nowrap cursor-pointer hover:bg-zinc-100"
                               >
                                 {editingCell?.id === item.id && editingCell?.field === 'storeCost' ? (
                                   <input
@@ -3295,7 +3295,7 @@
                               <td
                                 onClick={() => startCellEdit(item, 'promoCost')}
                                 className={`py-1.5 px-2.5 text-right tabular-nums whitespace-nowrap cursor-pointer hover:bg-zinc-100 ${
-                                  item.promoCost !== null ? 'font-semibold text-emerald-700' : 'text-zinc-700'
+                                  item.promoCost !== null ? 'font-semibold text-[#e95412]' : 'text-zinc-700'
                                 }`}
                                 title="由「店內成本 - 活動折價」自動產生，亦可點擊手動調整"
                               >
