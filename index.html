@@ -2758,7 +2758,7 @@
                                 <span className="text-zinc-500 hidden sm:inline">原始售價 <strong className="text-zinc-800 font-medium">{formatCurrency(item.price)}</strong></span>
                               )}
                               <span className="text-zinc-500">成本 <strong className="text-zinc-800 font-medium">{formatCurrency(item.cost)}</strong></span>
-                              <span className="text-zinc-500">店內 <strong className="text-[#1e9b59] font-semibold">{formatCurrency(item.storeCost)}</strong></span>
+                              <span className="text-zinc-500">店內 <strong className="text-[#116af4] font-semibold">{formatCurrency(item.storeCost)}</strong></span>
                               {item.promoCost !== null && (
                                 <span className="text-[#e95412] hidden md:inline">活動 <strong className="font-semibold">{formatCurrency(item.promoCost)}</strong></span>
                               )}
@@ -3247,7 +3247,7 @@
                               {/* 店內成本 */}
                               <td
                                 onClick={() => startCellEdit(item, 'storeCost')}
-                                className="py-1.5 px-2.5 text-right tabular-nums font-semibold text-[#1e9b59] whitespace-nowrap cursor-pointer hover:bg-zinc-100"
+                                className="py-1.5 px-2.5 text-right tabular-nums font-semibold text-[#116af4] whitespace-nowrap cursor-pointer hover:bg-zinc-100"
                               >
                                 {editingCell?.id === item.id && editingCell?.field === 'storeCost' ? (
                                   <input
